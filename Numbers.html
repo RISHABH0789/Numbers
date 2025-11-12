@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Numbers</title>
+</head>
+<body>
+  <div id="container">
+    <h1 id="num">0</h1>
+    <button onclick="minus_ten()">--</button>
+    <button onclick="minus()">-</button>
+    <button onclick="reset()">0</button>
+    <button onclick="plus()">+</button>
+    <button onclick="plus_ten()">++</button>
+  </div>
+</body>
+</html>
+<script>
+let num=0;
+function minus_ten(){
+  num=num-10;
+  document.getElementById("num").textContent = num;
+}
+function minus(){
+  num=num-1;
+  document.getElementById("num").textContent = num;
+}
+function reset(){
+  num=0;
+  document.getElementById("num").textContent = num;
+}
+function plus(){
+  num=num+1;
+  document.getElementById("num").textContent = num;
+}
+function plus_ten(){
+  num=num+10;
+  document.getElementById("num").textContent = num;
+}
+</script>
+<style>
+html{
+  height: 100%;
+  width: 100%;
+}
+body{
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#container{
+  margin-top: 50%;
+  height: 300px;
+  width: 90%;
+  background: rgb(30,30,30);
+  color: #fff;
+  text-align: center;
+  border-radius: 5px;
+  transition: 0.5s ease;
+}
+#container h1{
+  margin-top: 25px;
+  margin-bottom: 25px;
+  font-size: 100px;
+}
+#container button{
+  height: 50px;
+  width: 80px;
+  border: none;
+  border-radius: 10px;
+  font-size: 25px;
+  background: rgb(200,200,200);
+  transition: 0.5s ease;
+}
+#container:hover{
+  border: 2px solid orange;
+}
+#container button:hover{
+  transform: scale(1.03);
+  background: #fff;
+}
+</style>
